@@ -1,5 +1,12 @@
 # core-test-app
 
+## 0.1.10
+
+### Patch Changes
+
+- Updated dependencies
+  - @react-text-game/core@0.13.0
+
 ## 0.1.9
 
 ### Patch Changes

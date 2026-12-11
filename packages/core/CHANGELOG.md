@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.13.0
+
+### Minor Changes
+
+- Play story videos inline on iPhone.
+
+  Safari on iPhone plays a `<video>` without the `playsinline` attribute in
+  fullscreen, which hid the story text and the player's choices behind looping
+  story clips. `VideoComponent` props gain `playsInline` (default `true`), and the
+  UI renderer now puts `playsinline` on the `<video>` element unless a story step
+  passes `playsInline: false`.
+
 ## 0.12.0
 
 ### Minor Changes

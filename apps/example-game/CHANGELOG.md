@@ -1,5 +1,13 @@
 # example-game
 
+## 0.0.11
+
+### Patch Changes
+
+- Updated dependencies
+  - @react-text-game/core@0.13.0
+  - @react-text-game/ui@0.8.0
+
 ## 0.0.10
 
 ### Patch Changes
