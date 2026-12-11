@@ -2,7 +2,7 @@
 
 > **createAudio**(`src`, `options?`): [`AudioTrack`](../classes/AudioTrack.md)
 
-Defined in: [fabric.ts:35](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/core/src/audio/fabric.ts#L35)
+Defined in: [fabric.ts:35](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/core/src/audio/fabric.ts#L35)
 
 Factory function to create a new audio track.
 

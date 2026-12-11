@@ -2,7 +2,7 @@
 
 > **VersionSource** = `"--game-version"` \| `"entry export"` \| `"package.json"` \| `"engine default"`
 
-Defined in: [loadEntry.ts:34](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/devtools/src/loadEntry.ts#L34)
+Defined in: [loadEntry.ts:34](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/devtools/src/loadEntry.ts#L34)
 
 Where the game version in a capture came from.
 

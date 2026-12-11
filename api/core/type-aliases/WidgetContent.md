@@ -2,7 +2,7 @@
 
 > **WidgetContent** = `ReactNode` \| `React.FC`
 
-Defined in: [packages/core/src/passages/widget.ts:29](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/core/src/passages/widget.ts#L29)
+Defined in: [packages/core/src/passages/widget.ts:29](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/core/src/passages/widget.ts#L29)
 
 Content type for Widget passages.
 Can be a ReactNode directly, or a React functional component.

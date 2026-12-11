@@ -2,7 +2,7 @@
 
 > **RefText** = `object`
 
-Defined in: [types.ts:54](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/messenger/src/types.ts#L54)
+Defined in: [types.ts:54](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/messenger/src/types.ts#L54)
 
 A pointer back into the script beat that produced the text.
 
@@ -18,7 +18,7 @@ must travel through `params` rather than being interpolated into the node.
 
 > **beatId**: `string`
 
-Defined in: [types.ts:57](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/messenger/src/types.ts#L57)
+Defined in: [types.ts:57](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/messenger/src/types.ts#L57)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [types.ts:57](https://github.com/laruss/react-text-game/blob/377f8c7
 
 > **kind**: `"ref"`
 
-Defined in: [types.ts:55](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/messenger/src/types.ts#L55)
+Defined in: [types.ts:55](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/messenger/src/types.ts#L55)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [types.ts:55](https://github.com/laruss/react-text-game/blob/377f8c7
 
 > **scriptId**: `string`
 
-Defined in: [types.ts:56](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/messenger/src/types.ts#L56)
+Defined in: [types.ts:56](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/messenger/src/types.ts#L56)
 
 ***
 
@@ -42,6 +42,6 @@ Defined in: [types.ts:56](https://github.com/laruss/react-text-game/blob/377f8c7
 
 > **slot**: `string`
 
-Defined in: [types.ts:59](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/messenger/src/types.ts#L59)
+Defined in: [types.ts:59](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/messenger/src/types.ts#L59)
 
 Which text of the beat this refers to, e.g. `"text"`, `"caption"`, `"alt:0"`.
