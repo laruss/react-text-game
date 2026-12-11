@@ -57,6 +57,7 @@ describe("story leaf components", () => {
         expect(video.loop).toBe(true);
         expect(video.muted).toBe(true);
         expect(video.controls).toBe(false);
+        expect(video.hasAttribute("playsinline")).toBe(true);
         expect(video.querySelector("source")?.getAttribute("src")).toBe(
             "/intro.mp4"
         );
@@ -71,6 +72,7 @@ describe("story leaf components", () => {
                         autoPlay: false,
                         loop: false,
                         muted: false,
+                        playsInline: false,
                         className: "ending-video",
                     },
                 } as VideoComponent,
@@ -82,6 +84,7 @@ describe("story leaf components", () => {
         expect(video.autoplay).toBe(false);
         expect(video.loop).toBe(false);
         expect(video.muted).toBe(false);
+        expect(video.hasAttribute("playsinline")).toBe(false);
         expect(video.className).toContain("ending-video");
     });
 

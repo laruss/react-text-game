@@ -375,6 +375,20 @@ export interface VideoComponent extends BaseComponent {
          * Users can still unmute via controls if `controls: true`.
          */
         muted?: boolean;
+
+        /**
+         * Whether the video should play inline, within the page, instead of
+         * switching to fullscreen.
+         *
+         * @defaultValue true
+         *
+         * @remarks
+         * Renders the `playsinline` attribute. Without it, Safari on iPhone
+         * plays the video in fullscreen, which hides the story text and the
+         * player's choices. Set to `false` to let iOS use its fullscreen
+         * player.
+         */
+        playsInline?: boolean;
     };
 }
 

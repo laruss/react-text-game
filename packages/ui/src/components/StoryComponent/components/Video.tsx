@@ -13,6 +13,7 @@ export const Video = ({ component: { props, content } }: VideoProps) => (
         autoPlay={props?.autoPlay ?? true}
         loop={props?.loop ?? true}
         muted={props?.muted ?? true}
+        playsInline={props?.playsInline ?? true}
     >
         <source src={content} />
         Your browser does not support the video tag.
