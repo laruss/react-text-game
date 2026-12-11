@@ -45,11 +45,18 @@ the bumps instead of publishing. Merge it to release, or drop it and run step 2 
 
 #### One-time setup
 
-- `NPM_TOKEN` repository secret — a granular npm access token with read/write on the
-  `@react-text-game` scope. `GITHUB_TOKEN` is provided by Actions automatically.
-- On npmjs.com the packages must allow automation tokens
-  (Settings → "Require two-factor authentication or an automation token"; the
-  "disallow tokens" variant blocks CI publishing).
+- CI publishes through npm trusted publishing (OIDC): no npm token is stored anywhere.
+  Every package needs a trusted publisher on npmjs.com (package → Settings → Trusted
+  Publisher → GitHub Actions): user `laruss`, repository `react-text-game`, workflow
+  `ci.yml`, no environment, "Allow npm publish". `npm trust github` sets the same thing
+  up from the CLI (npm >= 11.15.0).
+- A new trusted publisher expires unless a publish through it succeeds within 48 hours,
+  so add it to a package right before that package's next release. As of core 0.13.0
+  and ui 0.8.0, core and ui have one; mdx, messenger and devtools do not yet.
+- The `release` job needs `id-token: write` and npm >= 11.5.1 (Node 24 bundles it).
+  Keep `NODE_AUTH_TOKEN`/`NPM_TOKEN` and setup-node's `registry-url` out of it: npm
+  answers a rejected token with E404 instead of falling back to OIDC.
+  `GITHUB_TOKEN` is provided by Actions automatically.
 - Provenance is enabled via `NPM_CONFIG_PROVENANCE`, which is why every publishable
   package carries an explicit `repository` object with its `directory`.
 - `release` is the one script that deliberately skips `bunx --bun`. `--bun` also forces
