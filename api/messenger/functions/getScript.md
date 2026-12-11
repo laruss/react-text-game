@@ -2,7 +2,7 @@
 
 > **getScript**(`id`): [`Script`](../type-aliases/Script.md) \| `undefined`
 
-Defined in: [scripts/define.ts:57](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/messenger/src/scripts/define.ts#L57)
+Defined in: [scripts/define.ts:57](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/messenger/src/scripts/define.ts#L57)
 
 Looks up a defined script.
 

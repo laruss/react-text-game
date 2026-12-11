@@ -2,7 +2,7 @@
 
 > **HelperOptions**\<`T`\> = `Omit`\<`T`, `"props"`\> & `T` *extends* `object` ? `NonNullable`\<`TProps`\> : `unknown`
 
-Defined in: [packages/core/src/passages/definition.ts:55](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/core/src/passages/definition.ts#L55)
+Defined in: [packages/core/src/passages/definition.ts:55](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/core/src/passages/definition.ts#L55)
 
 Flattens a component or hotspot type into the single options bag its helper
 accepts: everything nested under `props` is hoisted to the top level.

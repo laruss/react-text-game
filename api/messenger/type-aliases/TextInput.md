@@ -2,7 +2,7 @@
 
 > **TextInput** = [`StaticText`](StaticText.md) \| `ReactNode`
 
-Defined in: [types.ts:81](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/messenger/src/types.ts#L81)
+Defined in: [types.ts:81](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/messenger/src/types.ts#L81)
 
 Text an author may pass to a message beat.
 

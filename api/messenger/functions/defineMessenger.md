@@ -2,7 +2,7 @@
 
 > **defineMessenger**(`options`): [`Messenger`](../type-aliases/Messenger.md)
 
-Defined in: [messenger.ts:110](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/messenger/src/messenger.ts#L110)
+Defined in: [messenger.ts:110](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/messenger/src/messenger.ts#L110)
 
 Configures messenger-wide behaviour and returns the cross-chat facade.
 

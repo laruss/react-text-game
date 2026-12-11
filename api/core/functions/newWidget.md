@@ -2,7 +2,7 @@
 
 > **newWidget**(`id`, `content`): [`Widget`](../classes/Widget.md)
 
-Defined in: [packages/core/src/passages/widget.ts:146](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/core/src/passages/widget.ts#L146)
+Defined in: [packages/core/src/passages/widget.ts:146](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/core/src/passages/widget.ts#L146)
 
 Factory function for creating Widget passages.
 

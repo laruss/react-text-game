@@ -2,7 +2,7 @@
 
 > **resolveText**(`text`): `ReactNode`
 
-Defined in: [resolve.ts:31](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/messenger/src/resolve.ts#L31)
+Defined in: [resolve.ts:31](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/messenger/src/resolve.ts#L31)
 
 Resolves persisted text to something renderable.
 

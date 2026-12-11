@@ -2,7 +2,7 @@
 
 > **mergeSchemas**(`schemas`): [`SaveSchema`](../interfaces/SaveSchema.md)
 
-Defined in: [schema.ts:139](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/devtools/src/schema.ts#L139)
+Defined in: [schema.ts:139](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/devtools/src/schema.ts#L139)
 
 Merges schemas captured from several saves of the same game version.
 

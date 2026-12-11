@@ -2,7 +2,7 @@
 
 > **schemaFromSaveFile**(`bytes`, `gameId`, `gameVersion?`): [`SaveSchema`](../interfaces/SaveSchema.md)
 
-Defined in: [artifacts.ts:102](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/devtools/src/artifacts.ts#L102)
+Defined in: [artifacts.ts:102](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/devtools/src/artifacts.ts#L102)
 
 Derives a schema from an exported `.sx` save file.
 

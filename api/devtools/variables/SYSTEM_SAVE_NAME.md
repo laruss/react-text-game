@@ -2,7 +2,7 @@
 
 > `const` **SYSTEM\_SAVE\_NAME**: `"__SYSTEM_INITIAL_STATE__"` = `"__SYSTEM_INITIAL_STATE__"`
 
-Defined in: [artifacts.ts:15](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/devtools/src/artifacts.ts#L15)
+Defined in: [artifacts.ts:15](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/devtools/src/artifacts.ts#L15)
 
 Name the engine reserves for the pristine initial state it writes on every
 `Game.init()`.

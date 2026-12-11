@@ -2,7 +2,7 @@
 
 > **selectFirstUnreadKey**(`vars`): `string` \| `null`
 
-Defined in: [selectors.ts:11](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/messenger/src/selectors.ts#L11)
+Defined in: [selectors.ts:11](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/messenger/src/selectors.ts#L11)
 
 Key of the oldest entry the player has not seen, or `null` when the chat is
 fully read.

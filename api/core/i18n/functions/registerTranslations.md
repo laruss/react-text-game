@@ -2,7 +2,7 @@
 
 > **registerTranslations**(`resources`): `void`
 
-Defined in: [registry.ts:48](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/core/src/i18n/registry.ts#L48)
+Defined in: [registry.ts:48](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/core/src/i18n/registry.ts#L48)
 
 Registers default translations contributed by a package.
 

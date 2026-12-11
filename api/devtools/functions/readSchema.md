@@ -2,7 +2,7 @@
 
 > **readSchema**(`filePath`): `Promise`\<[`SaveSchema`](../interfaces/SaveSchema.md)\>
 
-Defined in: [store.ts:78](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/devtools/src/store.ts#L78)
+Defined in: [store.ts:78](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/devtools/src/store.ts#L78)
 
 Reads and validates one snapshot file.
 

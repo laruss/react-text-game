@@ -2,7 +2,7 @@
 
 > `const` **DEFAULT\_AUDIO\_OPTIONS**: `object`
 
-Defined in: [constants.ts:16](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/core/src/audio/constants.ts#L16)
+Defined in: [constants.ts:16](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/core/src/audio/constants.ts#L16)
 
 Default audio configuration values.
 

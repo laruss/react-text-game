@@ -2,4 +2,4 @@
 
 > **MapImageProps** = `Readonly`\<\{ `imagePositionInfo?`: [`ImagePositionInfo`](../interfaces/ImagePositionInfo.md); `mapImage`: `MapImageType`; \}\>
 
-Defined in: [components/InteractiveMapComponent/MapImage.tsx:9](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/ui/src/components/InteractiveMapComponent/MapImage.tsx#L9)
+Defined in: [components/InteractiveMapComponent/MapImage.tsx:9](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/ui/src/components/InteractiveMapComponent/MapImage.tsx#L9)

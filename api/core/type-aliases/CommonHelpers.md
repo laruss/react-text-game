@@ -2,7 +2,7 @@
 
 > **CommonHelpers** = `object`
 
-Defined in: [packages/core/src/passages/definition.ts:61](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/core/src/passages/definition.ts#L61)
+Defined in: [packages/core/src/passages/definition.ts:61](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/core/src/passages/definition.ts#L61)
 
 Helpers available in every passage type's toolbox.
 
@@ -12,7 +12,7 @@ Helpers available in every passage type's toolbox.
 
 > **jump**: (`target`) => () => `void`
 
-Defined in: [packages/core/src/passages/definition.ts:75](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/core/src/passages/definition.ts#L75)
+Defined in: [packages/core/src/passages/definition.ts:75](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/core/src/passages/definition.ts#L75)
 
 Builds a click handler that navigates to another passage.
 
@@ -48,7 +48,7 @@ h.actions([{ content: 'Continue', action: h.jump(chapter2) }]);
 
 > **when**: \<`T`\>(`condition`, `value`) => `T` \| `undefined`
 
-Defined in: [packages/core/src/passages/definition.ts:90](https://github.com/laruss/react-text-game/blob/eec26bc9ed999238cfd09c6ed359f08cfbe32a5d/packages/core/src/passages/definition.ts#L90)
+Defined in: [packages/core/src/passages/definition.ts:90](https://github.com/laruss/react-text-game/blob/377f8c7244e10dbbed55f714ec153db5596758d0/packages/core/src/passages/definition.ts#L90)
 
 Returns `value` when `condition` is truthy, otherwise `undefined`.
 
