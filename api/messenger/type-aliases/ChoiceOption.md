@@ -2,7 +2,7 @@
 
 > **ChoiceOption** = `object`
 
-Defined in: [scripts/types.ts:116](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/scripts/types.ts#L116)
+Defined in: [scripts/types.ts:116](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/scripts/types.ts#L116)
 
 One selectable reply.
 
@@ -12,7 +12,7 @@ One selectable reply.
 
 > **content**: [`TextInput`](TextInput.md)
 
-Defined in: [scripts/types.ts:118](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/scripts/types.ts#L118)
+Defined in: [scripts/types.ts:118](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/scripts/types.ts#L118)
 
 Label shown to the player, and logged once chosen.
 
@@ -22,7 +22,7 @@ Label shown to the player, and logged once chosen.
 
 > `optional` **next**: [`Script`](Script.md) \| () => `void`
 
-Defined in: [scripts/types.ts:126](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/scripts/types.ts#L126)
+Defined in: [scripts/types.ts:126](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/scripts/types.ts#L126)
 
 What happens after the reply is logged.
 

@@ -2,7 +2,7 @@
 
 > **RawText** = `object`
 
-Defined in: [types.ts:25](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/types.ts#L25)
+Defined in: [types.ts:25](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/types.ts#L25)
 
 A frozen literal string.
 
@@ -12,7 +12,7 @@ A frozen literal string.
 
 > **kind**: `"raw"`
 
-Defined in: [types.ts:26](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/types.ts#L26)
+Defined in: [types.ts:26](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/types.ts#L26)
 
 ***
 
@@ -20,4 +20,4 @@ Defined in: [types.ts:26](https://github.com/laruss/react-text-game/blob/a0a4e4c
 
 > **text**: `string`
 
-Defined in: [types.ts:27](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/types.ts#L27)
+Defined in: [types.ts:27](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/types.ts#L27)

@@ -2,7 +2,7 @@
 
 > **Include**(`props`): `Element`
 
-Defined in: [mdx/src/components/Include.tsx:14](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/mdx/src/components/Include.tsx#L14)
+Defined in: [mdx/src/components/Include.tsx:14](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/mdx/src/components/Include.tsx#L14)
 
 Component for including another story passage within the current one.
 

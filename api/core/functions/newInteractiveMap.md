@@ -2,7 +2,7 @@
 
 > **newInteractiveMap**(`id`, `options`): [`InteractiveMap`](../classes/InteractiveMap.md)
 
-Defined in: [packages/core/src/passages/interactiveMap/fabric.ts:39](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/passages/interactiveMap/fabric.ts#L39)
+Defined in: [packages/core/src/passages/interactiveMap/fabric.ts:39](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/core/src/passages/interactiveMap/fabric.ts#L39)
 
 Creates an interactive map passage from a plain options object.
 

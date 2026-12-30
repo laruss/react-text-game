@@ -2,7 +2,7 @@
 
 > **schemaFromDump**(`dump`, `gameVersion?`): [`SaveSchema`](../interfaces/SaveSchema.md)
 
-Defined in: [artifacts.ts:147](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/devtools/src/artifacts.ts#L147)
+Defined in: [artifacts.ts:147](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/devtools/src/artifacts.ts#L147)
 
 Derives a schema from an IndexedDB record copied out of a browser.
 

@@ -2,7 +2,7 @@
 
 > `const` **SCHEMA\_VERSION**: `1` = `1`
 
-Defined in: [types.ts:8](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/devtools/src/types.ts#L8)
+Defined in: [types.ts:8](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/devtools/src/types.ts#L8)
 
 Format version of the snapshot files this tool writes and reads.
 

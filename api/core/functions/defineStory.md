@@ -2,7 +2,7 @@
 
 > **defineStory**\<`TProps`\>(`id`, `content`, `options?`): [`Story`](../classes/Story.md)
 
-Defined in: [packages/core/src/passages/story/fabric.ts:81](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/passages/story/fabric.ts#L81)
+Defined in: [packages/core/src/passages/story/fabric.ts:81](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/core/src/passages/story/fabric.ts#L81)
 
 Creates a story passage from a helpers-first content callback.
 

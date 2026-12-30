@@ -2,4 +2,4 @@
 
 > **SaveButtonProps** = `Omit`\<[`ButtonProps`](ButtonProps.md), `"children"` \| `"onClick"`\> & `Readonly`\<\{ `isIconOnly?`: `boolean`; `mode?`: `Omit`\<[`SaveLoadMode`](SaveLoadMode.md), `"load"`\>; \}\>
 
-Defined in: [components/SaveButton.tsx:11](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/ui/src/components/SaveButton.tsx#L11)
+Defined in: [components/SaveButton.tsx:11](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/ui/src/components/SaveButton.tsx#L11)

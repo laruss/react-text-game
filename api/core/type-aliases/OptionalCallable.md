@@ -2,7 +2,7 @@
 
 > **OptionalCallable**\<`T`\> = [`Callable`](Callable.md)\<`T` \| `undefined`\>
 
-Defined in: [packages/core/src/types.ts:41](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/types.ts#L41)
+Defined in: [packages/core/src/types.ts:41](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/core/src/types.ts#L41)
 
 ## Type Parameters
 

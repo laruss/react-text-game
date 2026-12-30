@@ -2,7 +2,7 @@
 
 > **AssertNoOptionals**\<`T`\> = \[[`OptionalKeys`](OptionalKeys.md)\<`T`\>\] *extends* \[`never`\] ? `unknown` : `object`
 
-Defined in: [packages/core/src/types.ts:25](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/types.ts#L25)
+Defined in: [packages/core/src/types.ts:25](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/core/src/types.ts#L25)
 
 A utility type that enforces the absence of optional keys in a given type `T`.
 If `T` contains any optional keys, it will produce a compile-time error listing the keys

@@ -2,7 +2,7 @@
 
 > `const` **m**: [`MessengerHelpers`](../type-aliases/MessengerHelpers.md)
 
-Defined in: [scripts/builder.ts:112](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/scripts/builder.ts#L112)
+Defined in: [scripts/builder.ts:112](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/scripts/builder.ts#L112)
 
 Beat builders, normally received as the argument of a [defineScript](../functions/defineScript.md)
 callback.

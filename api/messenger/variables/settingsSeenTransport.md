@@ -2,7 +2,7 @@
 
 > `const` **settingsSeenTransport**: [`SeenTransport`](../type-aliases/SeenTransport.md)
 
-Defined in: [seen/seenStore.ts:26](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/seen/seenStore.ts#L26)
+Defined in: [seen/seenStore.ts:26](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/seen/seenStore.ts#L26)
 
 Persists the seen record in the engine's settings table.
 

@@ -2,7 +2,7 @@
 
 > **putSaves**(`saves`, `mode`): `Promise`\<`number`\>
 
-Defined in: [packages/core/src/saves/db.ts:221](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/saves/db.ts#L221)
+Defined in: [packages/core/src/saves/db.ts:221](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/core/src/saves/db.ts#L221)
 
 Write whole save records, preserving the timestamp and version each one
 carries.

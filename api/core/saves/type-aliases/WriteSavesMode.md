@@ -2,7 +2,7 @@
 
 > **WriteSavesMode** = `"replace"` \| `"merge"`
 
-Defined in: [packages/core/src/saves/hooks/useWriteSaves.ts:14](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/saves/hooks/useWriteSaves.ts#L14)
+Defined in: [packages/core/src/saves/hooks/useWriteSaves.ts:14](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/core/src/saves/hooks/useWriteSaves.ts#L14)
 
 How incoming saves meet the ones already on the device.
 

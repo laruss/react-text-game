@@ -2,7 +2,7 @@
 
 > **CaptureSource** = `"code"` \| `"save"` \| `"dump"`
 
-Defined in: [types.ts:42](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/devtools/src/types.ts#L42)
+Defined in: [types.ts:42](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/devtools/src/types.ts#L42)
 
 Where a snapshot was captured from.
 

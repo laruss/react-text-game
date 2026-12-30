@@ -2,7 +2,7 @@
 
 > **ChatSummary** = `object`
 
-Defined in: [messenger.ts:37](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/messenger.ts#L37)
+Defined in: [messenger.ts:37](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/messenger.ts#L37)
 
 A chat as it appears in a chat list.
 
@@ -12,7 +12,7 @@ A chat as it appears in a chat list.
 
 > **avatar**: `string` \| `undefined`
 
-Defined in: [messenger.ts:40](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/messenger.ts#L40)
+Defined in: [messenger.ts:40](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/messenger.ts#L40)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [messenger.ts:40](https://github.com/laruss/react-text-game/blob/a0a
 
 > **chat**: [`Chat`](../classes/Chat.md)
 
-Defined in: [messenger.ts:38](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/messenger.ts#L38)
+Defined in: [messenger.ts:38](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/messenger.ts#L38)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [messenger.ts:38](https://github.com/laruss/react-text-game/blob/a0a
 
 > **lastActivityAt**: `number`
 
-Defined in: [messenger.ts:42](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/messenger.ts#L42)
+Defined in: [messenger.ts:42](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/messenger.ts#L42)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [messenger.ts:42](https://github.com/laruss/react-text-game/blob/a0a
 
 > **title**: `string`
 
-Defined in: [messenger.ts:39](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/messenger.ts#L39)
+Defined in: [messenger.ts:39](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/messenger.ts#L39)
 
 ***
 
@@ -44,4 +44,4 @@ Defined in: [messenger.ts:39](https://github.com/laruss/react-text-game/blob/a0a
 
 > **unread**: `number`
 
-Defined in: [messenger.ts:41](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/messenger.ts#L41)
+Defined in: [messenger.ts:41](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/messenger.ts#L41)

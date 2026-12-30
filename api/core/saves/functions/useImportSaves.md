@@ -2,7 +2,7 @@
 
 > **useImportSaves**(): (`file?`, `options?`) => `Promise`\<[`WriteSavesResult`](../type-aliases/WriteSavesResult.md)\>
 
-Defined in: [packages/core/src/saves/hooks/useImportSaves.ts:38](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/saves/hooks/useImportSaves.ts#L38)
+Defined in: [packages/core/src/saves/hooks/useImportSaves.ts:38](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/core/src/saves/hooks/useImportSaves.ts#L38)
 
 React hook that imports game saves from an encrypted file: opens a file
 picker, decodes the selection and writes what it holds.

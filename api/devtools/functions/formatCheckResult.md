@@ -2,7 +2,7 @@
 
 > **formatCheckResult**(`result`): `string`
 
-Defined in: [report.ts:37](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/devtools/src/report.ts#L37)
+Defined in: [report.ts:37](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/devtools/src/report.ts#L37)
 
 Renders a full check report: what was compared, every finding, and the verdict.
 

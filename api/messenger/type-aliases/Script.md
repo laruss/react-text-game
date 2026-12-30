@@ -2,7 +2,7 @@
 
 > **Script** = `object`
 
-Defined in: [scripts/types.ts:265](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/scripts/types.ts#L265)
+Defined in: [scripts/types.ts:265](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/scripts/types.ts#L265)
 
 A named, addressable sequence of beats.
 
@@ -12,7 +12,7 @@ A named, addressable sequence of beats.
 
 > `readonly` **build**: [`ScriptBuilder`](ScriptBuilder.md)
 
-Defined in: [scripts/types.ts:267](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/scripts/types.ts#L267)
+Defined in: [scripts/types.ts:267](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/scripts/types.ts#L267)
 
 ***
 
@@ -20,4 +20,4 @@ Defined in: [scripts/types.ts:267](https://github.com/laruss/react-text-game/blo
 
 > `readonly` **id**: `string`
 
-Defined in: [scripts/types.ts:266](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/scripts/types.ts#L266)
+Defined in: [scripts/types.ts:266](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/scripts/types.ts#L266)

@@ -2,7 +2,7 @@
 
 > **PendingChoice** = `object`
 
-Defined in: [chat.ts:65](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/chat.ts#L65)
+Defined in: [chat.ts:65](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/chat.ts#L65)
 
 A reply the player can currently pick.
 
@@ -12,7 +12,7 @@ A reply the player can currently pick.
 
 > **choiceId**: `string`
 
-Defined in: [chat.ts:66](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/chat.ts#L66)
+Defined in: [chat.ts:66](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/chat.ts#L66)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [chat.ts:66](https://github.com/laruss/react-text-game/blob/a0a4e4cc
 
 > **options**: `object`[]
 
-Defined in: [chat.ts:67](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/chat.ts#L67)
+Defined in: [chat.ts:67](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/chat.ts#L67)
 
 #### content
 

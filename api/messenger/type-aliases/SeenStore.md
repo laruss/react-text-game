@@ -2,7 +2,7 @@
 
 > **SeenStore** = `object`
 
-Defined in: [types.ts:272](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/types.ts#L272)
+Defined in: [types.ts:272](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/types.ts#L272)
 
 Cross-save record of which script beats the player has ever seen.
 
@@ -16,7 +16,7 @@ in-memory set and persists it through the engine's settings table.
 
 > **add**(`beatId`): `void`
 
-Defined in: [types.ts:277](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/types.ts#L277)
+Defined in: [types.ts:277](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/types.ts#L277)
 
 Records a beat as seen. Persisting may be debounced.
 
@@ -36,7 +36,7 @@ Records a beat as seen. Persisting may be debounced.
 
 > **flush**(): `Promise`\<`void`\>
 
-Defined in: [types.ts:283](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/types.ts#L283)
+Defined in: [types.ts:283](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/types.ts#L283)
 
 Forces any pending write to complete.
 
@@ -50,7 +50,7 @@ Forces any pending write to complete.
 
 > **has**(`beatId`): `boolean`
 
-Defined in: [types.ts:274](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/types.ts#L274)
+Defined in: [types.ts:274](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/types.ts#L274)
 
 Whether a beat has ever been seen. Synchronous by design.
 
@@ -70,7 +70,7 @@ Whether a beat has ever been seen. Synchronous by design.
 
 > **load**(): `Promise`\<`void`\>
 
-Defined in: [types.ts:280](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/types.ts#L280)
+Defined in: [types.ts:280](https://github.com/laruss/react-text-game/blob/e8b15ab24f58b1c554d8485204391aea96e3a3b1/packages/messenger/src/types.ts#L280)
 
 Loads persisted data. Call once during bootstrap.
 
