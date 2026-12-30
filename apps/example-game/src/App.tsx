@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Dialog } from "./components/Dialog";
+import { PassageSource } from "./components/PassageSource";
 import { sound } from "./game/audio";
 import { languages } from "./game/locales";
 import { endings, heroine, treasures, vesper } from "./game/registry";
@@ -211,6 +212,9 @@ export function App() {
                 )}
             </header>
             <PassageController />
+            {inGame && passage && (
+                <PassageSource key={passage.id} id={passage.id} />
+            )}
             {panel && (
                 <Dialog title={t(panel)} close={() => setPanel(null)}>
                     {panel === "pause" ? (

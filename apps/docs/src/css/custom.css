@@ -28,3 +28,59 @@
     --ifm-color-primary-lightest: #4fddbf;
     --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
+
+.navbar__items .live-demo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-inline: 0.6rem;
+    padding: 0.46rem 1rem;
+    border-radius: 0.55rem;
+    background: var(--ifm-color-primary);
+    color: white;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: background-color 0.15s;
+}
+.navbar__items .live-demo::before {
+    content: "";
+    border-block: 0.36em solid transparent;
+    border-left: 0.57em solid currentColor;
+}
+.navbar__items .live-demo:hover {
+    background: var(--ifm-color-primary-darker);
+    text-decoration: none;
+}
+[data-theme="dark"] .navbar__items .live-demo {
+    color: var(--ifm-background-color);
+}
+[data-theme="dark"] .navbar__items .live-demo:hover {
+    background: var(--ifm-color-primary-lighter);
+}
+@media (min-width: 997px) and (max-width: 1150px) {
+    .navbar__items {
+        --ifm-navbar-item-padding-horizontal: 0.4rem;
+        font-size: 0.875rem;
+        white-space: nowrap;
+    }
+}
+@media (max-width: 996px) {
+    .navbar__items .live-demo {
+        margin: 0;
+        padding: 0.45rem 0.75rem;
+        font-size: 0.9rem;
+    }
+}
+@media (max-width: 380px) {
+    .navbar__items .live-demo {
+        padding-inline: 0.55rem;
+        font-size: 0.82rem;
+    }
+    .navbar {
+        --ifm-navbar-padding-horizontal: 0.5rem;
+    }
+    .navbar__brand {
+        font-size: 0.85rem;
+        margin-right: 0;
+    }
+}

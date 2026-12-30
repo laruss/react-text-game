@@ -304,6 +304,14 @@ const config: Config = {
                     label: "GitHub",
                     position: "right",
                 },
+                {
+                    href: "/demo/",
+                    label: "Live Demo",
+                    className: "live-demo",
+                    position: "right",
+                    target: "_blank",
+                    rel: "noopener noreferrer",
+                },
             ],
         },
         footer: {

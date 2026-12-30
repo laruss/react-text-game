@@ -704,7 +704,7 @@ dialog .choice {
     pointer-events: none;
     position: absolute;
     inset: auto 0 0;
-    padding: 95px 20px clamp(18px, 4.5vh, 55px);
+    padding: 95px 64px clamp(18px, 4.5vh, 55px);
     text-align: center;
     background: linear-gradient(transparent, #060916a1 42%, #080918eb 90%);
     text-shadow: 0 2px 6px #050515;
@@ -715,7 +715,7 @@ dialog .choice {
     font-weight: 600;
 }
 .map-caption p {
-    max-width: min(90%, 810px);
+    max-width: 810px;
     margin: 6px auto 0;
     font-size: clamp(17px, 1.4vw, 21px);
     line-height: 1.25;
@@ -777,10 +777,7 @@ dialog .choice {
 }
 @media (max-height: 520px) and (orientation: landscape) {
     .map-caption {
-        padding: 46px 14px 10px;
-    }
-    [data-scene="vault"] .map-caption {
-        padding-inline: 60px;
+        padding: 46px 64px 10px;
     }
     .map-caption h1 {
         font-size: 24px;
@@ -792,7 +789,8 @@ dialog .choice {
     .back {
         top: auto;
         bottom: 12px;
-        left: 12px;
+        left: auto;
+        right: 12px;
         width: 44px;
         font-size: 0;
         gap: 0;
@@ -814,12 +812,60 @@ dialog .choice {
     .tip em {
         font-size: 15px;
     }
-    .map-caption {
-        padding-inline: 7px;
+    .map-caption h1 {
+        font-size: clamp(24px, 7vw, 32px);
     }
 }
 
 /* In-game overlays */
+.icon.source-button {
+    position: fixed;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    left: max(12px, env(safe-area-inset-left));
+    z-index: 2;
+}
+
+/* Keep the button below the choices when there is no side margin. */
+@media (max-width: 940px) {
+    #root:has(.stage) {
+        position: relative;
+        min-height: 100dvh;
+        padding-bottom: calc(32px + env(safe-area-inset-bottom));
+    }
+    #root:has(.stage) .source-button {
+        position: absolute;
+    }
+}
+dialog[open]:has(.source-meta) {
+    display: flex;
+    flex-direction: column;
+    width: min(760px, 96vw);
+    max-height: 92dvh;
+}
+dialog:has(.source-meta) h2 {
+    font-size: clamp(22px, 5vw, 32px);
+    margin-bottom: 18px;
+}
+.source-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    font: 14px monospace;
+    color: var(--gold);
+    background: #29283d;
+    border-bottom: 1px solid var(--line);
+}
+.source-code {
+    margin: 0;
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    background: #0b0c19;
+    color: #f2e5cd;
+    line-height: 1.55;
+}
+
 dialog {
     color: var(--paper);
     background: linear-gradient(145deg, #22223d, #0d1020);
@@ -1130,6 +1176,10 @@ li {
     dialog h2 {
         font-size: 26px;
         margin: 0 44px 16px 0;
+    }
+    .source-code {
+        font-size: 12px;
+        padding-block: 9px;
     }
     .pause-actions,
     .sample {

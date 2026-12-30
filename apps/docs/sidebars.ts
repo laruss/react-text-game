@@ -55,11 +55,6 @@ const sidebars: SidebarsConfig = {
                 { type: "link", label: "Devtools", href: "/api/devtools/" },
             ],
         },
-        {
-            type: "html",
-            value: '<a href="/demo/" target="_blank" rel="noopener noreferrer" class="menu__link">Live Demo</a>',
-            defaultStyle: true,
-        },
     ],
 };
 
