@@ -2,6 +2,6 @@
 
 > **PlainRichText** = [`RawText`](RawText.md) \| [`I18nText`](I18nText.md)
 
-Defined in: [text.ts:16](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/messenger/src/text.ts#L16)
+Defined in: [text.ts:16](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/text.ts#L16)
 
 Text that can be persisted without a script beat to point back to.

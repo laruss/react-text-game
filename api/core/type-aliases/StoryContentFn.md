@@ -2,7 +2,7 @@
 
 > **StoryContentFn**\<`TProps`\> = [`DefineFn`](DefineFn.md)\<[`StoryHelpers`](StoryHelpers.md), [`StoryContentItems`](StoryContentItems.md), `TProps`\>
 
-Defined in: [packages/core/src/passages/story/types.ts:1031](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/core/src/passages/story/types.ts#L1031)
+Defined in: [packages/core/src/passages/story/types.ts:1031](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/passages/story/types.ts#L1031)
 
 Content callback accepted by `defineStory`.
 

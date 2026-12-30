@@ -2,7 +2,7 @@
 
 > **preloadContent**(`assets`, `options`): `Promise`\<`Readonly`\<\{ `completed`: `number`; `failed`: `number`; `failures`: readonly `Readonly`\<\{ `asset`: [`PreloadAsset`](../type-aliases/PreloadAsset.md); `error`: `unknown`; \}\>[]; `succeeded`: `number`; `total`: `number`; \}\>\>
 
-Defined in: [packages/core/src/preload.ts:204](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/core/src/preload.ts#L204)
+Defined in: [packages/core/src/preload.ts:204](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/preload.ts#L204)
 
 Preloads and fully consumes a list of game assets with bounded concurrency.
 Duplicate sources are loaded once, individual failures are collected, and an

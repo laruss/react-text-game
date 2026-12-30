@@ -2,7 +2,7 @@
 
 > **MenuLabelOptions** = [`HelperOptions`](HelperOptions.md)\<`Omit`\<[`LabelHotspot`](../interfaces/LabelHotspot.md), `"type"` \| `"content"`\>\>
 
-Defined in: [packages/core/src/passages/interactiveMap/helpers.ts:70](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/core/src/passages/interactiveMap/helpers.ts#L70)
+Defined in: [packages/core/src/passages/interactiveMap/helpers.ts:70](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/passages/interactiveMap/helpers.ts#L70)
 
 Options accepted by [MapHelpers.label](MapHelpers.md) when the label is a
 [MapMenu](../interfaces/MapMenu.md) item.

@@ -2,7 +2,7 @@
 
 > **Severity** = `"error"` \| `"warning"` \| `"info"`
 
-Defined in: [types.ts:76](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/devtools/src/types.ts#L76)
+Defined in: [types.ts:76](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/devtools/src/types.ts#L76)
 
 How much attention a difference deserves.
 

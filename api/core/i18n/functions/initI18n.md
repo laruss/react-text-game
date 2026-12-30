@@ -2,7 +2,7 @@
 
 > **initI18n**(`config?`): `Promise`\<`void`\>
 
-Defined in: [init.ts:74](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/core/src/i18n/init.ts#L74)
+Defined in: [init.ts:74](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/i18n/init.ts#L74)
 
 Initializes the i18n (internationalization) system for the game engine.
 

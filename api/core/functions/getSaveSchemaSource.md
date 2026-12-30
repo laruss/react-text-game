@@ -2,7 +2,7 @@
 
 > **getSaveSchemaSource**(): [`SaveSchemaSource`](../interfaces/SaveSchemaSource.md)
 
-Defined in: [packages/core/src/saveSchema.ts:61](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/core/src/saveSchema.ts#L61)
+Defined in: [packages/core/src/saveSchema.ts:61](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/saveSchema.ts#L61)
 
 Captures the current shape of this game's saves.
 

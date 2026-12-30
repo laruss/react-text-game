@@ -2,7 +2,7 @@
 
 > **MapHelpers** = [`CommonHelpers`](CommonHelpers.md) & `object`
 
-Defined in: [packages/core/src/passages/interactiveMap/helpers.ts:129](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/core/src/passages/interactiveMap/helpers.ts#L129)
+Defined in: [packages/core/src/passages/interactiveMap/helpers.ts:129](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/core/src/passages/interactiveMap/helpers.ts#L129)
 
 Toolbox handed to the content callback of [defineInteractiveMap](../functions/defineInteractiveMap.md).
 

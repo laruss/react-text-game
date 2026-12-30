@@ -2,7 +2,7 @@
 
 > **resolveSystemText**(`key`, `params?`): `string`
 
-Defined in: [resolve.ts:88](https://github.com/laruss/react-text-game/blob/992a7083c2724e6b3ad5a97ef2cd976ecaccae80/packages/messenger/src/resolve.ts#L88)
+Defined in: [resolve.ts:88](https://github.com/laruss/react-text-game/blob/a0a4e4cccc9f5ba034fb31772883550cc657ba05/packages/messenger/src/resolve.ts#L88)
 
 Resolves an in-fiction system notice, such as a member joining a group.
 
