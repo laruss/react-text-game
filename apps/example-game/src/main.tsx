@@ -1,56 +1,42 @@
+import "@fontsource/alegreya/400.css";
+import "@fontsource/alegreya/600.css";
+import "@fontsource/cinzel-decorative/latin-700.css";
 import "./main.css";
-import "@/game/registry";
 
-import { GameProvider } from "@react-text-game/ui";
+import { GameProvider, RTGLogo } from "@react-text-game/ui";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-
-import { MainMenu } from "@/components/MainMenu";
-import { Toaster } from "@/components/ui/sonner";
-
 import { App } from "./App";
+import { MainMenu } from "./components/MainMenu";
+import { MapView, StoryView } from "./components/Scenes";
+import { translations } from "./game/locales";
+import { preload } from "./game/registry";
 
-/**
- * The Knight's Quest - Example Game
- *
- * A medieval fantasy text adventure demonstrating all features of:
- * - @react-text-game/core (entities, passages, save system)
- * - @react-text-game/ui (components, theming, navigation)
- *
- * Game Flow:
- * MainMenu → Intro → WorldMap → Village/Forest/Castle/DragonLair → Endings
- */
-const rootElement = document.getElementById("root");
-
-if (!rootElement) {
-    throw new Error("Root element was not found");
-}
-
-createRoot(rootElement).render(
+const root = document.getElementById("root");
+if (!root) throw new Error("Missing game root");
+createRoot(root).render(
     <StrictMode>
         <GameProvider
-            loadingScreen={{
-                backgroundImage: "./assets/backgrounds/parchment.webp",
-                text: ["Loading the realm...", "Preparing your quest..."],
-                progressBarClassName: "bg-amber-500",
-            }}
-            options={{
-                gameName: "the-knights-quest",
-                // startPassage: "castleMap",
-                isDevMode: import.meta.env.MODE === "development",
-            }}
-            preload={[
-                "./assets/maps/world-map.webp",
-                "./assets/backgrounds/parchment.webp",
-                "./assets/ui/inventory-icon.webp",
-            ]}
-            showSplashScreenOnDev
+            options={{ gameName: "vesper-the-stolen-hour", translations }}
+            preload={preload}
+            showSplashScreen={false}
             components={{
-                MainMenu: MainMenu,
+                MainMenu,
+                LoadingScreen: ({ progress }) => (
+                    <div className="loading">
+                        <RTGLogo className="loading-logo" />
+                        Vesper
+                        <progress
+                            aria-label="Vesper"
+                            value={progress.progress}
+                            max={1}
+                        />
+                    </div>
+                ),
+                passages: { Story: StoryView, InteractiveMap: MapView },
             }}
         >
             <App />
-            <Toaster position="top-center" />
         </GameProvider>
     </StrictMode>
 );
